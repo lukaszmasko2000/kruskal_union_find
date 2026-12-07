@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="kruskal_union_find/kruskal_union_find.vcxproj" Id="38afac94-372c-461f-86b2-b10d25c14959" />
+</Solution>
